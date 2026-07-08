@@ -4,7 +4,7 @@
 
 ## Requirements
 
-- **Software dependencies and versions:** pinned in `[environment.yml](environment.yml)`.
+- **Software dependencies and versions:** pinned in [`environment.yml`](environment.yml).
 
 ## Installation guide
 
