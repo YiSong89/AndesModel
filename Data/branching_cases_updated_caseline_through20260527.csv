@@ -1,0 +1,14 @@
+case_id,Gh_ID,WHO_case number,source_status,role_or_category,endpoint_role,is_imported_root,onset_date,original_onset_date,onset_date_source,confirmation_date,death_date,disembark_date,transmission_end_date,transmission_end_reason,Outcome,Cruise_crew,Cruise_passenger guest
+C01,1,Case 1,probable,imported_index,imported_confirmed_or_probable,True,2026-04-03,2026-04-03,reported_onset,,2026-04-11,2026-04-24,2026-04-11,death,death,N,Y
+C03,3,Case 3,confirmed,cruise_passenger,local_confirmed_probable,False,2026-04-21,2026-04-21,reported_onset,2026-05-02,,2026-04-27,2026-04-27,disembarkation,,N,Y
+C02,2,Case 2,confirmed,cruise_passenger,local_confirmed_probable,False,2026-04-22,2026-04-22,reported_onset,2026-05-04,2026-04-26,2026-04-24,2026-04-24,disembarkation,death,N,Y
+C04,4,Case 4,confirmed,cruise_passenger,local_confirmed_probable,False,2026-04-23,2026-04-23,reported_onset,2026-05-08,2026-05-02,,2026-05-02,death,death,N,Y
+C08,12,Case 8,confirmed,cruise_passenger,local_confirmed_probable,False,2026-04-28,2026-04-28,reported_onset,2026-06-10,,2026-04-15,2026-04-15,disembarkation,,N,Y
+C05,8,Case 5,confirmed,cruise_crew,local_confirmed_probable,False,2026-04-30,2026-04-30,reported_onset,2026-05-07,,2026-05-06,2026-05-06,disembarkation,,Y,N
+C06,7,Case 6,confirmed,cruise_crew,local_confirmed_probable,False,2026-05-01,2026-05-01,reported_onset,2026-05-07,,2026-05-06,2026-05-06,disembarkation,,Y,N
+C07,5,Case 7,confirmed,cruise_passenger,local_confirmed_probable,False,2026-05-01,2026-05-01,reported_onset,2026-05-06,,2026-04-24,2026-04-24,disembarkation,,N,Y
+C09,15,Case 9,confirmed,cruise_passenger,local_confirmed_probable,False,2026-05-10,2026-05-10,reported_onset,2026-05-11,,2026-05-10,2026-05-10,disembarkation,,N,Y
+C10,18,Case 10,confirmed,cruise_passenger,local_confirmed_probable,False,2026-05-10,2026-05-10,reported_onset,2026-05-12,,2026-05-10,2026-05-10,disembarkation,recovered,N,Y
+C11,20,Case 11,confirmed,cruise_passenger,local_confirmed_probable,False,2026-05-14,2026-05-14,reported_onset,2026-05-16,,2026-05-10,2026-05-10,disembarkation,recovered,N,Y
+C12,23,Case 12,confirmed,cruise_crew,local_confirmed_probable,False,2026-05-22,,confirmation_date_imputation,2026-05-22,,,,not_recorded,,Y,N
+C13,24,Case 13,confirmed,cruise_passenger,local_confirmed_probable,False,2026-05-25,,confirmation_date_imputation,2026-05-25,,,,not_recorded,,,Y
